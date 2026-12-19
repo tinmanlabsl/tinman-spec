@@ -1,0 +1,2 @@
+# Draft 1
+Validate with Python 3.12 and jsonschema 4 using `python check.py`. JSON Schema 2020-12 defines the wire formats. Resolve the report reference against the local event schema. Accept additional fields. Unknown kinds are display only. Reject incompatible major versions, malformed rows and conflicting (producer, id) duplicates. Never load a URL or path from a reference. The synthetic handoff is a recording from an independent local fixture. No record grants permission to run an action.

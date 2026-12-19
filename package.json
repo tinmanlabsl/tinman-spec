@@ -1,0 +1,17 @@
+{
+  "name": "tinman-spec",
+  "version": "0.1.0-dev",
+  "description": "",
+  "scripts": {
+    "test": "node --import tsx check.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "private": true,
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "tsx": "^4.23.16"
+  }
+}
