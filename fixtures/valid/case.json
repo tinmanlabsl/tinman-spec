@@ -1,0 +1,7 @@
+{
+  "v": 1,
+  "case_id": "booking.confirmation",
+  "case_version": "1",
+  "pack_version": "1",
+  "oracle": "confirmation_matches_record"
+}

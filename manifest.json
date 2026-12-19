@@ -1,0 +1,42 @@
+{
+  "fixtures/invalid/major.json": {
+    "valid": false,
+    "schema": "event-v2",
+    "sha256": "ef1869013648d54eb1392b4e5aeadfd52df09f301b232e703c06d44613600ecb"
+  },
+  "fixtures/invalid/missing.json": {
+    "valid": false,
+    "schema": "event-v2",
+    "sha256": "34192f004b4a0b9b8fe00d807171a26c7c4a362e0fb985d42174b5ddcef03a51"
+  },
+  "fixtures/invalid/path.json": {
+    "valid": false,
+    "schema": "event-v2",
+    "sha256": "ca9ca09965f9563a40294cff94c3924f93b4984ed32d032cd14c672ae687cecb"
+  },
+  "fixtures/valid/booking.json": {
+    "valid": true,
+    "schema": "event-v2",
+    "sha256": "ab217c8c2278f6a0765a0da896dca0dc6abebd0bf00ab1660338c5eb7860cfc6"
+  },
+  "fixtures/valid/case.json": {
+    "valid": true,
+    "schema": "case-v1",
+    "sha256": "240e41749cdc9b5a6c1e2d2bbac49a4705e81a3af256d857ee24c4522393a659"
+  },
+  "fixtures/valid/handoff.json": {
+    "valid": true,
+    "schema": "event-v2",
+    "sha256": "a50e5cd51b9e168ebf4cdc15e062be5ffa95a35da789ba6826fa2c0c5846318c"
+  },
+  "fixtures/valid/observation.json": {
+    "valid": true,
+    "schema": "observation-v1",
+    "sha256": "468dc5c9e78dd74a90e5eaa70d69ffbe65ccde1b387d9a5f9fb73c68a4700f38"
+  },
+  "fixtures/valid/report.json": {
+    "valid": true,
+    "schema": "report-v2",
+    "sha256": "76a704d1fc6ec6ff6c8813df69a8382aa229984e063d414270876b10e97e1150"
+  }
+}
